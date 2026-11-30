@@ -1,7 +1,13 @@
 class Main {
   public static void main(String[] args) {
     // 1. Define the vertices (buildings) based on the campus map
+    String[] vertices = {"Liberal Arts", "Student Services", "Health Careers & Sciences", 
+      "Health Technologies Center", "Recreation Center", "Technology Learning Center", 
+      "Business & Technology", "Theatre"};
+
     // 2-Define Edges
+    
+
     // 3. Create the graph (name "graph") using the vertices and edges
     // 4. Perform a depth-first search (name "dfs")(DFS) starting from the "Business & Technology" building
     // 5. Retrieve and print the search order of the DFS traversal

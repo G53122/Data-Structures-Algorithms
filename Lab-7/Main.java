@@ -12,6 +12,8 @@ class Main {
     };
 
     // 3. Create the graph (name "graph") using the vertices and edges.
+    Graph<String> graph = new UnweightedGraph<>(vertices, edges);
+
     // 4. Perform a depth-first search (name "dfs")(DFS) starting from the "Business & Technology" building
     // 5. Retrieve and print the search order of the DFS traversal
     // 6. Print the parent-child relationships for each vertex during the DFS traversal

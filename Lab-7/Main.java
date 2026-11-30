@@ -6,9 +6,12 @@ class Main {
       "Business & Technology", "Theatre"};
 
     // 2-Define Edges
-    
+    int[][] edges = {
+      {0, 1}, {1, 2}, {2, 3}, {3, 4}, {4, 5}, {5, 6}, {6, 7}, {7, 0},
+      {0, 7}, {7, 6}, {6, 5}, {5, 4}, {4, 3}, {3, 2}, {2, 1}, {1, 0}
+    };
 
-    // 3. Create the graph (name "graph") using the vertices and edges
+    // 3. Create the graph (name "graph") using the vertices and edges.
     // 4. Perform a depth-first search (name "dfs")(DFS) starting from the "Business & Technology" building
     // 5. Retrieve and print the search order of the DFS traversal
     // 6. Print the parent-child relationships for each vertex during the DFS traversal

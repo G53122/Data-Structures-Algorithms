@@ -35,7 +35,7 @@ class Main {
     dfs.printPath(graph.getIndex("Recreation Center"));
 
     // 8. Call printTree() to print the entire DFS tree (assuming this method exists in the UnweightedGraph class)
-    
+    dfs.printTree();
 
 }
 }

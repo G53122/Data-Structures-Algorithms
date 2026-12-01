@@ -28,10 +28,14 @@ class Main {
     for (int i = 0; i < searchOrders.size(); i++)
       if (dfs.getParent(i) != -1)
         System.out.println("parent of " + graph.getVertex(i) + " is " + graph.getVertex(dfs.getParent(i)));
-  }
 
     // 7. Call the printPath method (assuming this method exists in the UnweightedGraph class)
-     // 8. Call printTree() to print the entire DFS tree (assuming this method exists in the UnweightedGraph class)
+    dfs.printPath(graph.getIndex("Health Technologies Center"));
+    dfs.printPath(graph.getIndex("Student Services"));
+    dfs.printPath(graph.getIndex("Recreation Center"));
+
+    // 8. Call printTree() to print the entire DFS tree (assuming this method exists in the UnweightedGraph class)
     
 
+}
 }

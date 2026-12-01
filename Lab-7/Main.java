@@ -15,12 +15,20 @@ class Main {
     Graph<String> graph = new UnweightedGraph<>(vertices, edges);
 
     // 4. Perform a depth-first search (name "dfs")(DFS) starting from the "Business & Technology" building
+    UnweightedGraph<String>.SearchTree dfs = 
     graph.dfs(graph.getIndex("Business & Technology"));
-    
+
     // 5. Retrieve and print the search order of the DFS traversal
+    java.util.List<Integer> searchOrders = dfs.getSearchOrder();
+    System.out.println(dfs.getNumberOfVerticesFound() + " vertices are searched in this DFS order: ");
+    for (int i = 0; i < searchOrders.size(); i++) 
+      System.out.print(graph.getVertex(searchOrders.get(i)) + " ");
+
+
     // 6. Print the parent-child relationships for each vertex during the DFS traversal
     // 7. Call the printPath method (assuming this method exists in the UnweightedGraph class)
      // 8. Call printTree() to print the entire DFS tree (assuming this method exists in the UnweightedGraph class)
     
-  }
+
+}
 }

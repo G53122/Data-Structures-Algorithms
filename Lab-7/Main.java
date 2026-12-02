@@ -22,7 +22,7 @@ class Main {
     java.util.List<Integer> searchOrders = dfs.getSearchOrder();
     System.out.println(dfs.getNumberOfVerticesFound() + " vertices are searched in this DFS order: ");
     for (int i = 0; i < searchOrders.size(); i++) 
-      System.out.print(graph.getVertex(searchOrders.get(i)) + " ");
+      System.out.println(graph.getVertex(searchOrders.get(i)) + " ");
 
     // 6. Print the parent-child relationships for each vertex during the DFS traversal
     for (int i = 0; i < searchOrders.size(); i++)
